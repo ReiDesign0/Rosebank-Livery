@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thank You — Rosebank Farm Livery</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #f5f0e8;
+    --dark: #1a1510;
+    --rose: #8b3a3a;
+    --rose-light: #c47676;
+    --gold: #b8943a;
+    --muted: #6b6055;
+    --border: rgba(139, 58, 58, 0.2);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Jost', sans-serif; background: var(--cream); color: var(--dark); overflow-x: hidden; min-height: 100vh; display: flex; flex-direction: column; }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1.2rem 4rem;
+    background: rgba(245, 240, 232, 0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem; font-weight: 600; letter-spacing: 0.05em;
+    color: var(--rose); display: flex; align-items: center; gap: 0.6rem;
+    text-decoration: none;
+  }
+  .nav-logo span { color: var(--dark); }
+  .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+  .nav-links a {
+    text-decoration: none; font-size: 0.8rem; font-weight: 400;
+    letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); transition: color 0.3s;
+  }
+  .nav-links a:hover { color: var(--rose); }
+
+  /* THANK YOU SECTION */
+  .thank-you {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8rem 2rem 4rem;
+    text-align: center;
+  }
+  .thank-you-inner {
+    max-width: 600px;
+  }
+  .thank-you-eyebrow {
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.2rem;
+  }
+  .thank-you h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.4rem, 5vw, 3.6rem);
+    font-weight: 300;
+    line-height: 1.2;
+    color: var(--dark);
+    margin-bottom: 1.5rem;
+  }
+  .thank-you h1 em {
+    font-style: italic;
+    color: var(--rose);
+  }
+  .thank-you-divider {
+    width: 60px;
+    height: 1px;
+    background: var(--gold);
+    margin: 0 auto 1.8rem;
+    opacity: 0.6;
+  }
+  .thank-you p {
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.8;
+    color: var(--muted);
+    margin-bottom: 2.5rem;
+  }
+  .btn-home {
+    display: inline-block;
+    padding: 0.9rem 2.4rem;
+    background: var(--rose);
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    transition: background 0.3s, transform 0.2s;
+  }
+  .btn-home:hover {
+    background: var(--rose-light);
+    transform: translateY(-1px);
+  }
+
+  /* FOOTER */
+  footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 4rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.78rem;
+    color: var(--muted);
+    letter-spacing: 0.05em;
+  }
+  .footer-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    color: var(--rose);
+  }
+
+  @media (max-width: 768px) {
+    nav { padding: 1rem 1.5rem; }
+    .nav-links { gap: 1.5rem; }
+    footer { flex-direction: column; gap: 1rem; text-align: center; padding: 2rem 1.5rem; }
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .thank-you-inner { animation: fadeUp 0.8s ease both; }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">🌹 <span>Rosebank Farm</span> Livery</a>
+  <ul class="nav-links">
+    <li><a href="/#services">Services</a></li>
+    <li><a href="/#gallery">Gallery</a></li>
+    <li><a href="/#about">About</a></li>
+    <li><a href="/#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="thank-you">
+  <div class="thank-you-inner">
+    <div class="thank-you-eyebrow">Enquiry Received</div>
+    <h1>Thank you for <em>getting in touch</em></h1>
+    <div class="thank-you-divider"></div>
+    <p>We've received your enquiry and will be in touch with you shortly. At Rosebank Farm, every horse matters — and we look forward to learning more about yours.</p>
+    <a href="/" class="btn-home">Return Home</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Rosebank Farm Livery · 47 Tannaghmore Road, Ballynahinch</p>
+  <div class="footer-logo">🌹 Rosebank Farm Livery</div>
+  <p>Designed with love for horses</p>
+</footer>
+
+</body>
+</html>
